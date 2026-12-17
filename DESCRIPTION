@@ -1,0 +1,48 @@
+Package: mlr3cmprsk
+Title: Competing Risks Machine Learning for 'mlr3'
+Version: 0.0.9
+Authors@R: c(
+    person("John", "Zobolas", , "bblodfon@gmail.com", role = c("cre", "aut"),
+           comment = c(ORCID = "0000-0002-3609-8674")),
+    person("Marc", "Becker", , "marcbecker@posteo.de", role = "aut",
+           comment = c(ORCID = "0000-0002-8115-0400")),
+    person("Andreas", "Bender", , "bender.andreas@lmu.de", role = c("aut"),
+           comment = c(ORCID = "0000-0001-5628-8611")),
+    person("Andrzej", "Galecki", , "agalecki@umich.edu", role = "ctb",
+           comment = c(ORCID = "0000-0003-1542-4001"))
+  )
+Description: Provides a unified interface for right-censored competing
+    risks tasks in 'mlr3'.
+License: MIT + file LICENSE
+URL: https://mlr3cmprsk.mlr-org.com,
+        https://github.com/mlr-org/mlr3cmprsk
+BugReports: https://github.com/mlr-org/mlr3cmprsk/issues
+Depends: mlr3 (>= 1.8.0), R (>= 4.0.0)
+Imports: checkmate (>= 2.3.2), cli, cmprsk, data.table, mlr3misc (>=
+        0.24.0), paradox (>= 1.0.1), prodlim, R6, riskRegression,
+        survdistr (>= 0.0.3), survival
+Suggests: lgr, mirai, testthat (>= 3.3.0), withr
+ByteCompile: true
+Config/roxygen2/version: 8.1.1
+Config/testthat/edition: 3
+Encoding: UTF-8
+Collate: 'LearnerCompRisks.R' 'aaa.R' 'LearnerCompRisksAalenJohansen.R'
+        'LearnerCompRisksFineGray.R' 'MeasureCompRisks.R'
+        'MeasureCompRisksAUC.R' 'MeasureCompRisksBrierScore.R'
+        'MeasureCompRisksIntegratedBrierScore.R'
+        'PredictionCompRisks.R' 'PredictionDataCompRisks.R'
+        'TaskCompRisks.R' 'TaskGeneratorCompRisks.R' 'Task_hoel.R'
+        'Task_mgus2.R' 'Task_pbc.R' 'Task_transplant.R'
+        'as_prediction_cmprsk.R' 'as_task_cmprsk.R' 'bibentries.R'
+        'default_fallback.R' 'helpers.R' 'helpers_cif.R' 'sim_cmprsk.R'
+        'zzz.R'
+NeedsCompilation: no
+Packaged: 2026-11-23 00:13:41 UTC; john
+Author: John Zobolas [cre, aut] (ORCID:
+    <https://orcid.org/0000-0002-3609-8674>),
+  Marc Becker [aut] (ORCID: <https://orcid.org/0000-0002-8115-0400>),
+  Andreas Bender [aut] (ORCID: <https://orcid.org/0000-0001-5628-8611>),
+  Andrzej Galecki [ctb] (ORCID: <https://orcid.org/0000-0003-1542-4001>)
+Maintainer: John Zobolas <bblodfon@gmail.com>
+Repository: CRAN
+Date/Publication: 2026-12-17 13:10:45 UTC
